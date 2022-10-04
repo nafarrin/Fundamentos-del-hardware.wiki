@@ -11,4 +11,6 @@ La solución propuesta ha sido
   MOVE RB ACC   //Colocamos el resultado de la suma en el registro B
   PRINT RB      //imprimimos por pantalla el resultado de la suma que tenemos almacenado en el registro B
 
-![imatge](https://user-images.githubusercontent.com/3472361/193797820-4853f591-f871-4ee1-b318-dfdb6d7a9e69.png)
+
+![imatge](https://user-images.githubusercontent.com/3472361/193799280-43016ee2-a44a-45eb-a6d0-adf2b6c252d9.png)
+
