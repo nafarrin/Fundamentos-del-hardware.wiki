@@ -1,1 +1,0 @@
-UT 1 - Arquitectura d'ordinadors
